@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Apao</title>
+</head>
+<body>
+	<h1>Javascript exercise 2</h1>
+	<input type="text" placeholder="Enter your name" id="userName">
+
+	<button 
+	onclick="turnOn() ">
+	turn On light</button>
+
+	<img id="myImg" src="img/pic_bulboff.gif">
+
+	<button onclick="turnOff()">
+	turn off light</button>
+
+	<p id="statusText"></p>
+	
+
+
+
+	<script>
+
+		function turnOn(){
+			//	สั่งให้เปลี่ยนรูปที่ myImh เป็น On
+			document.getElementById('myImg').src='img/pic_bulbon.gif'
+			//ดึงข้อความจาก input id ชื่อว่า userNAme
+			let userName = document.getElementById('userName').value
+            //เอาข้อความจาก userName + สถานะ แสดงที่ id ชื่อว่่า statusText
+			document.getElementById('statusText').textContent = userName+'เปิดไฟ'
+		}
+
+		function turnOff(){
+			document.getElementById('myImg').src='img/pic_bulboff.gif'
+			let userName = document.getElementById('userName').value
+            
+			document.getElementById('statusText').textContent = userName+'ปิดไฟ'
+			
+		}
+
+	</script>
+</body>
+</html>
